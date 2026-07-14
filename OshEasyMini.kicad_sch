@@ -7,7 +7,7 @@
 	(title_block
 		(title "MetrumITX")
 		(date "2025-12-19")
-		(rev "v1.1")
+		(rev "v1.2")
 		(company "Leviathan Flight Systems")
 		(comment 1 "Copyright 2025 by Bdale Garbee")
 	)
@@ -10907,20 +10907,10 @@
 		(uuid "f4c634b0-45ab-4239-b01e-f6a8fe84f6f6")
 	)
 	(junction
-		(at 187.96 269.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f87b70fe-0da0-4c14-9c82-1f61b6e75d0f")
-	)
-	(junction
 		(at 325.12 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fe805012-0ae1-4fea-a4b2-9b3a431c8dcd")
-	)
-	(no_connect
-		(at 147.32 251.46)
-		(uuid "28bc2c0a-16d6-45d0-8d52-6c28bcb392bf")
 	)
 	(no_connect
 		(at 344.17 38.1)
@@ -10941,6 +10931,10 @@
 	(no_connect
 		(at 354.33 63.5)
 		(uuid "888f75ef-e188-4569-8000-2dd5e761a988")
+	)
+	(no_connect
+		(at 147.32 243.84)
+		(uuid "927a52af-dd73-4c47-8343-513486013f56")
 	)
 	(no_connect
 		(at 147.32 241.3)
@@ -10977,6 +10971,10 @@
 	(no_connect
 		(at 177.8 259.08)
 		(uuid "e49e479f-5931-4441-a8db-f0a6eaaeae2f")
+	)
+	(no_connect
+		(at 177.8 269.24)
+		(uuid "eea3a1cc-8cde-40ab-8939-6ef67679e302")
 	)
 	(no_connect
 		(at 261.62 231.14)
@@ -11081,6 +11079,16 @@
 			(type default)
 		)
 		(uuid "055d2bfb-db56-4359-8a6d-477c5ff967ff")
+	)
+	(wire
+		(pts
+			(xy 147.32 251.46) (xy 140.97 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "056c33d4-4061-4925-a6cf-2f79253fdf6a")
 	)
 	(wire
 		(pts
@@ -11734,6 +11742,16 @@
 	)
 	(wire
 		(pts
+			(xy 140.97 251.46) (xy 140.97 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30c214a6-8a41-4897-b666-fd520865c9a7")
+	)
+	(wire
+		(pts
 			(xy 104.14 127) (xy 104.14 104.14)
 		)
 		(stroke
@@ -12084,16 +12102,6 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 246.38) (xy 135.89 243.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "472d3ad4-5b71-4506-8cdc-df71bc6afead")
-	)
-	(wire
-		(pts
 			(xy 309.88 121.92) (xy 309.88 123.19)
 		)
 		(stroke
@@ -12421,6 +12429,16 @@
 			(type default)
 		)
 		(uuid "6cb45abc-fac1-4b3e-9afd-6979b50ff59a")
+	)
+	(wire
+		(pts
+			(xy 130.81 243.84) (xy 133.35 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d9acdce-1bd4-43ab-bc35-1f60d26422af")
 	)
 	(wire
 		(pts
@@ -13141,16 +13159,6 @@
 			(type default)
 		)
 		(uuid "9929b29d-de9b-4cb3-9471-642ec660b356")
-	)
-	(wire
-		(pts
-			(xy 146.05 243.84) (xy 147.32 243.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "99b48159-33b4-430f-9508-0013323fc4e2")
 	)
 	(wire
 		(pts
@@ -13934,16 +13942,6 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 243.84) (xy 138.43 243.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc2a92a2-222b-4396-ab48-e566c6327a5e")
-	)
-	(wire
-		(pts
 			(xy 120.65 43.18) (xy 120.65 45.72)
 		)
 		(stroke
@@ -14271,16 +14269,6 @@
 			(type default)
 		)
 		(uuid "e069f1ae-9d40-4fac-97f1-eb489df630c2")
-	)
-	(wire
-		(pts
-			(xy 177.8 269.24) (xy 187.96 269.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e0beb7be-2c72-4c87-8121-3c8b3535d444")
 	)
 	(wire
 		(pts
@@ -26750,73 +26738,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 135.89 250.19 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "aa4a574b-1fa9-4e08-8f17-4522538926ec")
-		(property "Reference" "R56"
-			(at 133.35 249.936 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 135.89 250.19 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
-			(at 134.112 250.19 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 135.89 250.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 135.89 250.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "aaa9aabc-b74a-4c97-9bd2-4d68a1694385")
-		)
-		(pin "2"
-			(uuid "361155c5-12f5-4d34-a493-c19b504f3b5c")
-		)
-		(instances
-			(project "OshEasyMini"
-				(path "/dd7a172f-a780-496c-a5d6-72309e0b3597"
-					(reference "R56")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:L_Small")
 		(at 354.33 156.21 90)
 		(unit 1)
@@ -29302,7 +29223,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 135.89 254 0)
+		(at 130.81 243.84 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -29310,7 +29231,7 @@
 		(dnp no)
 		(uuid "d74dfded-279c-4473-821b-f4aac6acd3f3")
 		(property "Reference" "#PWR014"
-			(at 135.89 260.35 0)
+			(at 130.81 250.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29319,7 +29240,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 134.112 258.064 0)
+			(at 129.032 247.904 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29328,7 +29249,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 135.89 254 0)
+			(at 130.81 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29337,7 +29258,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 254 0)
+			(at 130.81 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29346,7 +29267,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 135.89 254 0)
+			(at 130.81 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29971,7 +29892,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 142.24 243.84 0)
+		(at 137.16 243.84 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -29980,7 +29901,7 @@
 		(fields_autoplaced yes)
 		(uuid "e234c731-84b4-467b-accb-f19dd683f746")
 		(property "Reference" "D6"
-			(at 141.9226 247.65 90)
+			(at 136.8426 247.65 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29989,7 +29910,7 @@
 			)
 		)
 		(property "Value" "PPS"
-			(at 139.3826 247.65 90)
+			(at 134.3026 247.65 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29998,7 +29919,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 142.24 243.84 0)
+			(at 137.16 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30007,7 +29928,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 142.24 243.84 0)
+			(at 137.16 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30016,7 +29937,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 142.24 243.84 0)
+			(at 137.16 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30025,7 +29946,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 142.24 243.84 0)
+			(at 137.16 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
