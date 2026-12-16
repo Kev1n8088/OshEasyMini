@@ -1,12 +1,12 @@
-%TF.GenerationSoftware,KiCad,Pcbnew,9.0.7*%
-%TF.CreationDate,2026-05-18T07:39:22-04:00*%
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.4*%
+%TF.CreationDate,2026-12-02T14:18:28-08:00*%
 %TF.ProjectId,OshEasyMini,4f736845-6173-4794-9d69-6e692e6b6963,rev?*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Soldermask,Top*%
 %TF.FilePolarity,Negative*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 9.0.7) date 2026-05-18 07:39:22*
+G04 Created by KiCad (PCBNEW 10.0.4) date 2026-12-02 14:18:28*
 %MOMM*%
 %LPD*%
 G01*
@@ -76,7 +76,7 @@ G04 Aperture macros list end*
 %ADD42FreePoly3,0.000000*%
 %ADD43FreePoly4,0.000000*%
 %ADD44FreePoly5,0.000000*%
-%ADD45RoundRect,0.120000X0.000000X-0.169706X0.169706X0.000000X0.000000X0.169706X-0.169706X0.000000X0*%
+%ADD45RoundRect,0.095000X0.000000X-0.205061X0.205061X0.000000X0.000000X0.205061X-0.205061X0.000000X0*%
 %ADD46FreePoly0,0.000000*%
 %ADD47FreePoly1,0.000000*%
 %ADD48RoundRect,0.100000X-0.100000X0.130000X-0.100000X-0.130000X0.100000X-0.130000X0.100000X0.130000X0*%
